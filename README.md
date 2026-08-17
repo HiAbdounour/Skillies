@@ -36,4 +36,12 @@ Comme mentionné dans la licence et dans le guide de contribution, tout ce qui e
 Cependant, par respect envers les auteurs, le fichier ``CREDITS.md`` recense pour chaque fichier de skilly son auteur. Libre à vous de le mentionner.
 
 Par ailleurs :
-/// insérer ici le All-Contributors thing
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
